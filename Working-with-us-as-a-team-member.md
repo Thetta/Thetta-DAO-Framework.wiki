@@ -1,11 +1,12 @@
 ### Working with us as a team member
 
 Working with us as a team member gives you WRITE access to our Task Tracker.
-So you are able to move, delete or add new tasks. 
-Each commit **should be assigned** to the task. 
-You should add the task number to your commit message. Github will automatically connect the commit and task. Please see below. 
+So you will be able to move, delete or add new tasks. 
 
-0. We should add you to the Thetta team members:
+Each commit **should be assigned** to the task. 
+To do that you should add the task number to your commit message. Github will then automatically connect the commit with the task. Please see below. 
+
+0. Before you go we should add you to the Thetta team members:
 ![Team Members picture](https://i.imgsafe.org/0f/0fc4ae310b.png)
 
 1. Clone the repository to your computer.
