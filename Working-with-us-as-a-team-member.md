@@ -23,7 +23,7 @@ git pull origin dev2
 
 ```
 # Create new branch
-git checkout -b michaels-branch
+git checkout -b john-doe-branch
 ```
 
 4. Build
@@ -53,11 +53,11 @@ git commit -a -m "I fixed the bug #42. Wrong number of arguments in the Voting c
 
 8. Ok. Now push your commits to OUR repository on the github.
 ```
-# Pushing to michaels-branch branch
-git push origin michaels-branch
+# Pushing to john-doe-branch branch
+git push origin john-doe-branch
 ```
 
-9. Once code is pushed to YOUR repository -> create new Pull Request FROM michaels-branch (thats your branch) TO the **dev2** branch.
+9. Once code is pushed to YOUR repository -> create new Pull Request FROM john-doe-branch (thats your branch) TO the **dev2** branch.
 ![Pull Request](https://image.ibb.co/cK0YVJ/pull_request.png)
 
 10. You SHOULD request the code review. We do not allow to merge the Pull Request without it going through the code review.
