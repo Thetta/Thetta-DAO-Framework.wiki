@@ -60,8 +60,8 @@ git push origin john-doe-branch
 9. Once code is pushed to YOUR repository -> create new Pull Request FROM john-doe-branch (thats your branch) TO the **dev2** branch.
 ![Pull Request](https://image.ibb.co/cK0YVJ/pull_request.png)
 
-10. You SHOULD request the code review. We do not allow to merge the Pull Request without it going through the code review.
-11. During the code review we can ask you for some changes or will write you some comments.
+10. You SHOULD request the code review. We do not allow to merge the Pull Request without it going through the code review. During the code review we can ask you for some changes or will write you some comments.
+11. Move task to 'In review' column
 12. Once code review  is complete -> we will merge your Pull Request to the **dev2** branch.
 
 You can continue working in your branch.
