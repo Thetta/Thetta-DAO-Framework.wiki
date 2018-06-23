@@ -26,7 +26,7 @@ npm run test
 
 7. Now commit your changes:
 ```
-git commit -a -m "I fixed the bug with wrong number of arguments in the Voting constructor"
+git commit -a -m "I fixed the bug #23 - wrong number of arguments in the Voting constructor"
 ```
 
 8. Ok. Now push your commits to YOUR fork on the github.
