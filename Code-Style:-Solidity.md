@@ -22,12 +22,12 @@ contract FallbackToWeiReceiver {
 }
 
 // 4 - Spaces around conditionals
-function callActionIfEnded(VotingStorage storage store) public {
-	if(!store.finishedWithYes && isFinished(store) && isYes(store)) { 
+function callActionIfEnded(VotingStorage storage _store) public {
+	if(!_store.finishedWithYes && isFinished(_store) && isYes(_store)) { 
 		// should not be callable again!!!
-		store.finishedWithYes = true;
+		_store.finishedWithYes = true;
 		emit CallAction();
-		store.proposal.action(); // can throw!
+		_store.proposal.action(); // can throw!
 	}
 }		
 
@@ -60,7 +60,7 @@ constructor(
 function setStdDaoTokenVotingID(uint _stdDaoTokenVotingID) public;
 
 // Events should be named starting with UpperCase 
-event MoneyFlow_WithdrawDonations(address _by, address _to, uint _balance);
+event MoneyFlowWithdrawDonations(address _by, address _to, uint _balance);
 
 // Constants
 bytes32 constant public WITHDRAW_DONATIONS = keccak256("withdrawDonations");
